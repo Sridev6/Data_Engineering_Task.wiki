@@ -94,6 +94,6 @@ When the pipeline features is scheduled to run on a scheduler, then when somethi
 Data_Engineering_Task/container_folder/newyoker_task/etl/__init__.py
   ```
 
-A sample failure notification will look like this,
+A failure notification will look like this,
 
 <img align="centre" width="600" height="400" src="https://github.com/Sridev6/Data_Engineering_Task/blob/master/diagrams/task_error.png">
