@@ -1,12 +1,12 @@
 # Table of Contents  
-	* [Overview](#overview)
-	* [Abstraction Layer](#abstraction_layer)
-		* [Executor](#executor)
-		* [Task](#task)
-	* [Modules](#modules)
-	* [Pipeline Layer - DAG](#pipeline-layer)
-		* [Simple Pipeline](#simple-pipeline)
-		* [Complex Pipeline](#complex-pipeline)
+* [Overview](#overview)
+* [Abstraction Layer](#abstraction_layer)
+	* [Executor](#executor)
+	* [Task](#task)
+* [Modules](#modules)
+* [Pipeline Layer - DAG](#pipeline-layer)
+	* [Simple Pipeline](#simple-pipeline)
+	* [Complex Pipeline](#complex-pipeline)
 
 
 The entire task is designed to consists of 4 modules, 1 abstraction layer and 1 pipeline layer (DAG) so that the number of modules can be extended or added for maintainability and flexibility purpose.
