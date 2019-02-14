@@ -89,7 +89,7 @@ It's good to have task dependancy. But there are some tasks completely independe
 
 <a name="notify-email"></a>
 ### Notify Failures by Email
-When the pipeline features is scheduled to run on a scheduler, then when something goes wrong we need to be notified. Hence, any task failures is sent as an email to set recipients.  The email addresses can be updated here,
+When the pipeline is scheduled to run on a scheduler and when something goes wrong we need to be notified. Hence, any task failures is sent as an email to some recipients.  The email addresses can be updated here,
  ```
 Data_Engineering_Task/container_folder/newyoker_task/etl/__init__.py
   ```
