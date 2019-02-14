@@ -7,6 +7,7 @@
 * [Pipeline Layer - DAG](#pipeline-layer)
 	* [Simple Pipeline](#simple-pipeline)
 	* [Complex Pipeline](#complex-pipeline)
+* [Notify Failures by Email](#notify-email)
 
 
 The entire task is designed to consists of 4 modules, 1 abstraction layer and 1 pipeline layer (DAG) so that the number of modules can be extended or added for maintainability and flexibility purpose.
@@ -85,6 +86,8 @@ It's good to have task dependancy. But there are some tasks completely independe
 
 **Note** : An advanced version can be done using Airflow. This is just a complete custom built Pythonic version to showcase object oriented programming in action.
 
+
+<a name="notify-email"></a>
 ### Notify Failures by Email
 When the pipeline features is scheduled to run on a scheduler, then when something goes wrong we need to be notified. Hence, any task failures is sent as an email to set recipients.  The email addresses can be updated here,
  ```
